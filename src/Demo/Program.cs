@@ -42,3 +42,5 @@ await Example01.RunDemoAsync(
     FlowJoinMode.WaitAll);
 
 await Example02.RunDemoAsync(workflowRunner);
+
+await Example03.RunDemoAsync(workflowRunner);
